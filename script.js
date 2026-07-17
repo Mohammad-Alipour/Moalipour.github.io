@@ -1,71 +1,298 @@
-// Smooth scroll
-document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(a => {
-  a.addEventListener('click', e => {
-    e.preventDefault();
-    const el = document.querySelector(a.getAttribute('href'));
-    if (el) el.scrollIntoView({ behavior: 'smooth' });
+
+const mobileMenuButton =
+  document.getElementById("mobileMenuButton");
+
+const mobileMenu =
+  document.getElementById("mobileMenu");
+
+
+if (mobileMenuButton && mobileMenu) {
+
+  mobileMenuButton.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("active");
+
+    const icon =
+      mobileMenuButton.querySelector("i");
+
+    if (mobileMenu.classList.contains("active")) {
+
+      icon.classList.remove("fa-bars");
+
+      icon.classList.add("fa-xmark");
+
+    } else {
+
+      icon.classList.remove("fa-xmark");
+
+      icon.classList.add("fa-bars");
+
+    }
+
   });
-});
-
-// Navbar active state
-const navLinks = document.querySelectorAll('.navbar a');
-navLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    navLinks.forEach(l => l.classList.remove('active'));
-    link.classList.add('active');
-  });
-});
 
 
-// Theme toggle with auto detection
-const themeBtn = document.getElementById('themeToggle');
-const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+  mobileMenu
+    .querySelectorAll("a")
+    .forEach(link => {
 
-function applyTheme(isDark) {
-  document.body.classList.toggle('dark', isDark);
-  if (themeBtn) themeBtn.textContent = isDark ? '☀️' : '🌙';
-  localStorage.setItem('theme', isDark ? 'dark' : 'light');
-}
+      link.addEventListener("click", () => {
 
-const saved = localStorage.getItem('theme');
-if (saved) applyTheme(saved === 'dark');
-else applyTheme(prefersDark.matches);
+        mobileMenu.classList.remove("active");
 
-prefersDark.addEventListener('change', e => applyTheme(e.matches));
-if (themeBtn) themeBtn.addEventListener('click', () => applyTheme(!document.body.classList.contains('dark')));
+        const icon =
+          mobileMenuButton.querySelector("i");
 
-// Typing effect for landing subtitle
-const typeText = document.getElementById("typeText");
-const text = "Backend Developer — Golang & System Design";
-let idx = 0;
+        icon.classList.remove("fa-xmark");
 
-function type() {
-  if (idx < text.length) {
-    typeText.textContent += text.charAt(idx);
-    idx++;
-    setTimeout(type, 80);
-  }
-}
-if (typeText) type();
+        icon.classList.add("fa-bars");
 
-// Landing transition
-const landing = document.getElementById('landing');
-const enterBtn = document.getElementById('enterBtn');
-const resumeWrap = document.querySelector('.wrap');
-
-if (enterBtn) {
-  enterBtn.addEventListener('click', () => {
-    if (landing.classList.contains('fade-out')) return;
-    landing.classList.add('fade-out');
-    setTimeout(() => {
-      landing.style.display = 'none';
-      resumeWrap.classList.remove('hidden');
-      resumeWrap.style.opacity = 0;
-      document.body.classList.remove('landing-active');
-      requestAnimationFrame(() => {
-        resumeWrap.style.transition = 'opacity 0.8s ease';
-        resumeWrap.style.opacity = 1;
       });
-    }, 700);
+
+    });
+
+}
+
+const architectureNodes =
+  document.querySelectorAll(".architecture-node");
+
+const architectureTooltip =
+  document.getElementById("architectureTooltip");
+
+const tooltipTitle =
+  document.getElementById("tooltipTitle");
+
+const tooltipDescription =
+  document.getElementById("tooltipDescription");
+
+
+architectureNodes.forEach(node => {
+
+  node.addEventListener("click", () => {
+
+    const isActive =
+      node.classList.contains("active");
+
+
+    architectureNodes.forEach(item => {
+
+      item.classList.remove("active");
+
+    });
+
+
+    if (isActive) {
+
+      architectureTooltip.classList.remove("active");
+
+      return;
+
+    }
+
+
+    node.classList.add("active");
+
+
+    tooltipTitle.textContent =
+      node.dataset.title;
+
+
+    tooltipDescription.textContent =
+      node.dataset.description;
+
+
+    architectureTooltip.classList.add("active");
+
   });
+
+});
+
+
+document.addEventListener("click", event => {
+
+  const clickedInsideArchitecture =
+    event.target.closest(".architecture");
+
+  if (!clickedInsideArchitecture) {
+
+    architectureNodes.forEach(node => {
+
+      node.classList.remove("active");
+
+    });
+
+    architectureTooltip.classList.remove("active");
+
+  }
+
+});
+
+const revealElements =
+  document.querySelectorAll(".reveal");
+
+
+const revealObserver =
+  new IntersectionObserver(
+
+    entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          entry.target.classList.add("visible");
+
+          revealObserver.unobserve(
+            entry.target
+          );
+
+        }
+
+      });
+
+    },
+
+    {
+
+      threshold: 0.12
+
+    }
+
+  );
+
+
+revealElements.forEach(element => {
+
+  revealObserver.observe(element);
+
+});
+
+
+const sections =
+  document.querySelectorAll("section[id]");
+
+const navLinks =
+  document.querySelectorAll(".nav-links a");
+
+
+const sectionObserver =
+  new IntersectionObserver(
+
+    entries => {
+
+      entries.forEach(entry => {
+
+        if (entry.isIntersecting) {
+
+          navLinks.forEach(link => {
+
+            link.classList.remove("active");
+
+          });
+
+
+          const activeLink =
+            document.querySelector(
+              `.nav-links a[href="#${entry.target.id}"]`
+            );
+
+
+          if (activeLink) {
+
+            activeLink.classList.add("active");
+
+          }
+
+        }
+
+      });
+
+    },
+
+    {
+
+      rootMargin: "-40% 0px -50% 0px"
+
+    }
+
+  );
+
+
+sections.forEach(section => {
+
+  sectionObserver.observe(section);
+
+});
+
+
+document
+  .querySelectorAll('a[href^="#"]')
+  .forEach(link => {
+
+    link.addEventListener("click", event => {
+
+      const targetId =
+        link.getAttribute("href");
+
+
+      if (
+        !targetId ||
+        targetId === "#"
+      ) {
+
+        return;
+
+      }
+
+
+      const target =
+        document.querySelector(targetId);
+
+
+      if (!target) {
+
+        return;
+
+      }
+
+
+      event.preventDefault();
+
+
+      const headerHeight =
+        document.querySelector(
+          ".site-header"
+        ).offsetHeight;
+
+
+      const targetPosition =
+        target.getBoundingClientRect().top +
+        window.scrollY -
+        headerHeight -
+        20;
+
+
+      window.scrollTo({
+
+        top: targetPosition,
+
+        behavior: "smooth"
+
+      });
+
+    });
+
+  });
+
+const prefersReducedMotion =
+  window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  );
+
+
+if (prefersReducedMotion.matches) {
+
+  document.documentElement.style.scrollBehavior =
+    "auto";
+
 }
