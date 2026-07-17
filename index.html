@@ -1,33 +1,65 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <title>Mohammad Alipour — Backend Developer</title>
-  <meta name="description" content="Personal website & resume of Mohammad Alipour — backend developer specializing in Golang, PostgreSQL, and high-performance systems." />
-  <meta name="author" content="Mohammad Alipour" />
-  <meta name="keywords" content="Mohammad Alipour, Golang Developer, Backend Engineer, Resume, Portfolio, Software Engineer" />
 
-  <!--favicon -->
+  <meta
+    name="description"
+    content="Mohammad Alipour is a Backend Developer specializing in Java, Spring Boot, microservices, REST APIs, and event-driven systems."
+  />
+
+  <meta name="author" content="Mohammad Alipour" />
+
+  <meta
+    name="keywords"
+    content="Mohammad Alipour, Backend Developer, Java Developer, Spring Boot Developer, Java Backend Engineer"
+  />
+
   <link rel="icon" href="assets/profile.jpg" type="image/jpeg" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mohammad Alipour — Backend Developer" />
-  <meta property="og:description" content="Golang developer focused on clean, scalable backend systems. Explore my projects and experience." />
+  <meta
+    property="og:description"
+    content="Backend Developer specializing in Java, Spring Boot, microservices, and event-driven systems."
+  />
   <meta property="og:url" content="https://mohammadalipour.ir" />
-  <meta property="og:image" content="https://mohammadalipour.ir/assets/profile.jpg" />
+  <meta
+    property="og:image"
+    content="https://mohammadalipour.ir/assets/profile.jpg"
+  />
   <meta property="og:site_name" content="Mohammad Alipour" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Mohammad Alipour — Backend Developer" />
-  <meta name="twitter:description" content="Golang developer focusing on scalable backend systems." />
-  <meta name="twitter:image" content="https://mohammadalipour.ir/assets/profile.jpg" />
+  <meta
+    name="twitter:description"
+    content="Backend Developer specializing in Java and Spring Boot."
+  />
+  <meta
+    name="twitter:image"
+    content="https://mohammadalipour.ir/assets/profile.jpg"
+  />
 
   <link rel="canonical" href="https://mohammadalipour.ir" />
 
@@ -41,189 +73,820 @@
     "jobTitle": "Backend Developer",
     "worksFor": {
       "@type": "Organization",
-      "name": "Freelance / Open Source"
+      "name": "Azkiservice"
     },
     "sameAs": [
       "https://github.com/mohammad-alipour",
-      "https://www.linkedin.com/in/Mohmmadalipour"
+      "https://www.linkedin.com/in/mohammdalipour/"
     ]
   }
   </script>
-
-  <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-S276K8HLGF"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-S276K8HLGF');
-  </script>
 </head>
 
-<body class="landing-active">
+<body>
 
-  <!-- Landing Page -->
-  <div id="landing" class="landing active">
+  <header class="site-header">
 
-    <!-- Navigation -->
-    <nav class="navbar">
-    <ul>
-    <li><a href="#home" class="active">Home</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#blog">Blog</a></li>
-    <li><a href="#contact">Contact</a></li>
-    </ul>
+    <nav class="navbar container">
+
+      <a href="#home" class="brand">
+        <span class="brand-mark">MA</span>
+        <span class="brand-name">Mohammad Alipour</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+      </div>
+
+      <a href="#contact" class="nav-contact">
+        Let's talk
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+      </a>
+
+      <button class="mobile-menu-button" id="mobileMenuButton">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
     </nav>
 
-    <div class="landing-content">
-      <img src="assets/profile.jpg" alt="Mohammad Alipour" class="landing-avatar">
-      <h1>Mohammad Alipour</h1>
-      <p id="typeText" class="typing-text"></p>
+    <div class="mobile-menu" id="mobileMenu">
 
-      <div class="socials">
-        <a href="https://github.com/mohammad-alipour" target="_blank" aria-label="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="https://www.linkedin.com/in/Mohmmadalipour" target="_blank" aria-label="LinkedIn">
-          <i class="fa-brands fa-linkedin"></i>
-        </a>
-        <a href="mailto:imoalipour@gmail.com" aria-label="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-      </div>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
 
-      <button id="enterBtn" class="btn enter-btn">Enter Resume</button>
     </div>
-  </div>
 
-  <!-- Resume Content -->
-  <div class="wrap hidden">
-    <header class="hero">
-      <div class="avatar">
-        <img src="assets/profile.jpg" alt="Profile picture of Mohammad Alipour">
-      </div>
+  </header>
 
-      <div style="flex:1">
-        <div class="hero-top-row">
-          <h1>Mohammad Alipour</h1>
-        </div>
 
-        <p class="muted">Backend Developer — Clean, responsive interfaces & performance-minded</p>
-        <div class="ctas">
-          <a class="btn btn-primary" href="#contact">Contact</a>
-          <a class="btn btn-outline" href="#" onclick="event.preventDefault(); window.print();">Print / Download</a>
-          <button class="toggle-theme" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
-        </div>
-      </div>
-    </header>
+  <main>
 
-    <main class="grid">
-      <!-- MAIN COLUMN -->
-      <section>
-        <div class="card" style="margin-bottom:14px">
-          <h2>About</h2>
-          <p class="muted small">
-            Passionate software developer with strong experience in Golang, focusing on software engineering concepts. Skilled in web server design, database modeling, and creating efficient system flows. Interested in concurrency, operating systems fundamentals, and memory management.
+    <section class="hero-section" id="home">
+
+      <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+
+          <div class="availability">
+            <span class="availability-dot"></span>
+            Currently working at Azkiservice
+          </div>
+
+          <h1>
+            Backend Developer
+            <span class="hero-highlight">building reliable systems.</span>
+          </h1>
+
+          <p class="hero-description">
+            I'm Mohammad Alipour, a Backend Developer focused on
+            <strong>Java</strong> and <strong>Spring Boot</strong>.
+            I build APIs, services, and backend systems designed to be
+            reliable, maintainable, and scalable.
           </p>
-        </div>
 
-        <div class="card" style="margin-bottom:14px">
-          <h2>Projects</h2>
-          <div class="projects">
-            <div class="project">
-              <strong>BondFlix</strong>
-              <p class="small muted">Platform for simultaneous and online movie watching with multiple users.</p>
-              <a href="https://github.com/Mohammad-Alipour/bondflix">Repo →</a>
-            </div>
-            <div class="project">
-              <strong>Cafe Menu API</strong>
-              <p class="small muted">Go + PostgreSQL API for a cafe menu — deployed and monitored.</p>
-              <a href="https://github.com/Mohammad-Alipour/menu-api">Repo →</a>
-            </div>
-            <div class="project">
-              <strong>Task CLI</strong>
-              <p class="small muted">A lightweight CLI tool to manage tasks using Go.</p>
-              <a href="https://github.com/Mohammad-Alipour/task-cli">Repo →</a>
-            </div>
-               <div class="project">
-              <strong>Other</strong>
-              <p class="small muted">Open to freelance & team opportunities.</p>
-              <a href="#contact">Contact →</a>
-            </div>
+          <div class="hero-actions">
+
+            <a href="#projects" class="button button-primary">
+              View my work
+              <i class="fa-solid fa-arrow-down"></i>
+            </a>
+
+            <a
+              href="mailto:imoalipour@gmail.com"
+              class="button button-secondary"
+            >
+              Get in touch
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
           </div>
+
+          <div class="hero-socials">
+
+            <a
+              href="https://github.com/mohammad-alipour"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-github"></i>
+              GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/mohammdalipour/"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+              LinkedIn
+            </a>
+
+            <a href="mailto:imoalipour@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              Email
+            </a>
+
+          </div>
+
         </div>
 
-<div class="card">
-  <h2>Experience</h2>
+        <div class="architecture-wrapper reveal">
 
-  <div class="item">
-    <div class="meta">Nov 2025 — Present · 2 mos</div>
-    <h3>
-      <img src="assets/azkiservice.png" alt="Azkiservice Logo" style="width:30px; height:30px; vertical-align:middle; margin-right:8px;">
-      Back End Developer — Azkiservice | ازکی‌سرویس
-    </h3>
-    <p class="small muted">Working as an intern on backend development using Java and Spring Boot.</p>
-    <div class="small muted">Tehran, Iran · On-site</div>
-    <div class="skills" style="margin-top:4px;">
-      <span class="chip">Java</span>
-      <span class="chip">Spring Boot</span>
+          <div class="architecture-header">
+
+            <div>
+              <span class="architecture-label">
+                SYSTEM ARCHITECTURE
+              </span>
+
+              <h2>How I think about backend systems.</h2>
+            </div>
+
+            <span class="architecture-status">
+              <span></span>
+              Online
+            </span>
+
+          </div>
+
+
+          <div class="architecture">
+
+            <div class="architecture-line line-1"></div>
+            <div class="architecture-line line-2"></div>
+            <div class="architecture-line line-3"></div>
+            <div class="architecture-line line-4"></div>
+            <div class="architecture-line line-5"></div>
+            <div class="architecture-line line-6"></div>
+
+
+            <button
+              class="architecture-node node-api"
+              data-title="REST APIs"
+              data-description="Designing clear and maintainable interfaces for communication between clients and services."
+            >
+              <span class="node-icon">
+                <i class="fa-solid fa-code"></i>
+              </span>
+
+              <span>
+                <strong>REST APIs</strong>
+                <small>Interfaces</small>
+              </span>
+            </button>
+
+
+            <button
+              class="architecture-node node-rabbit"
+              data-title="Event-Driven Systems"
+              data-description="Using asynchronous communication and messaging to build loosely coupled services."
+            >
+              <span class="node-icon">
+                <i class="fa-solid fa-arrows-to-circle"></i>
+              </span>
+
+              <span>
+                <strong>RabbitMQ</strong>
+                <small>Messaging</small>
+              </span>
+            </button>
+
+
+            <div class="architecture-core">
+
+              <div class="core-ring"></div>
+
+              <div class="core-content">
+
+                <i class="fa-solid fa-leaf"></i>
+
+                <strong>Spring Boot</strong>
+
+                <small>Backend Core</small>
+
+              </div>
+
+            </div>
+
+            <button
+              class="architecture-node node-db"
+              data-title="Data Persistence"
+              data-description="Working with relational databases and designing reliable data models."
+            >
+              <span class="node-icon">
+                <i class="fa-solid fa-database"></i>
+              </span>
+
+              <span>
+                <strong>PostgreSQL</strong>
+                <small>Database</small>
+              </span>
+            </button>
+
+
+            <button
+              class="architecture-node node-services"
+              data-title="Microservices"
+              data-description="Building independent services with clear responsibilities and communication boundaries."
+            >
+              <span class="node-icon">
+                <i class="fa-solid fa-cubes"></i>
+              </span>
+
+              <span>
+                <strong>Services</strong>
+                <small>Architecture</small>
+              </span>
+            </button>
+
+
+            <div class="architecture-tooltip" id="architectureTooltip">
+
+              <strong id="tooltipTitle"></strong>
+
+              <p id="tooltipDescription"></p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section" id="about">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <span class="section-number">01</span>
+
+          <div>
+            <span class="eyebrow">A LITTLE ABOUT ME</span>
+
+            <h2>From writing code to building systems.</h2>
+          </div>
+
+        </div>
+
+
+        <div class="about-grid">
+
+          <div class="about-main reveal">
+
+            <p class="large-text">
+              I’m a Backend Developer who enjoys understanding how systems
+              work beneath the surface.
+            </p>
+
+            <p>
+              My current focus is Java and Spring Boot, with a growing interest
+              in system design, distributed systems, microservices, and
+              event-driven architectures.
+            </p>
+
+            <p>
+              I care about writing code that is easy to understand, systems
+              that are predictable under pressure, and solutions that solve
+              real problems instead of simply adding complexity.
+            </p>
+
+          </div>
+
+          <div class="about-facts reveal">
+
+            <div class="fact">
+
+              <span class="fact-number">01</span>
+
+              <div>
+                <strong>Backend First</strong>
+                <p>APIs, services, data, and the systems behind products.</p>
+              </div>
+
+            </div>
+
+
+            <div class="fact">
+
+              <span class="fact-number">02</span>
+
+              <div>
+                <strong>Always Learning</strong>
+                <p>Exploring architecture, scalability, and better engineering practices.</p>
+              </div>
+
+            </div>
+
+
+            <div class="fact">
+
+              <span class="fact-number">03</span>
+
+              <div>
+                <strong>Real Systems</strong>
+                <p>Interested in software that works reliably in production.</p>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="section experience-section" id="experience">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <span class="section-number">02</span>
+
+          <div>
+            <span class="eyebrow">EXPERIENCE</span>
+
+            <h2>A journey from intern to developer.</h2>
+          </div>
+
+        </div>
+
+        <div class="experience-card reveal">
+
+          <div class="experience-company">
+
+            <div class="company-logo">
+
+              <img
+                src="assets/azkiservice.png"
+                alt="Azkiservice"
+              />
+
+            </div>
+
+            <div>
+
+              <h3>Azkiservice</h3>
+
+              <span>Tehran, Iran · Hybrid</span>
+
+            </div>
+
+          </div>
+
+
+          <div class="experience-timeline">
+
+            <div class="timeline-item current">
+
+              <div class="timeline-marker"></div>
+
+              <div class="timeline-content">
+
+                <div class="timeline-meta">
+
+                  <span>Apr 2026 — Present</span>
+
+                  <span class="employment-type">
+                    Full-time
+                  </span>
+
+                </div>
+
+                <h3>Backend Developer</h3>
+
+                <p>
+                  Developing backend services using Java and Spring Boot
+                  within a microservice architecture.
+                </p>
+
+                <div class="experience-tags">
+
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>Microservices</span>
+                  <span>RabbitMQ</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+            <div class="timeline-item">
+
+              <div class="timeline-marker"></div>
+
+              <div class="timeline-content">
+
+                <div class="timeline-meta">
+
+                  <span>Nov 2025 — Mar 2026</span>
+
+                  <span class="employment-type">
+                    Internship
+                  </span>
+
+                </div>
+
+                <h3>Backend Developer Intern</h3>
+
+                <p>
+                  Started my backend development journey at Azkiservice,
+                  working with Java and Spring Boot.
+                </p>
+
+                <div class="experience-tags">
+
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="section" id="projects">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <span class="section-number">03</span>
+
+          <div>
+            <span class="eyebrow">SELECTED WORK</span>
+
+            <h2>Things I’ve built.</h2>
+          </div>
+
+        </div>
+
+
+        <div class="projects-grid">
+
+
+          <article class="project-card featured reveal">
+
+            <div class="project-top">
+
+              <span class="project-index">01</span>
+
+              <a
+                href="https://github.com/Mohammad-Alipour/bondflix"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-type">
+                REAL-TIME PLATFORM
+              </span>
+
+              <h3>BondFlix</h3>
+
+              <p>
+                A platform for watching movies together online,
+                enabling multiple users to share a synchronized
+                viewing experience.
+              </p>
+
+            </div>
+
+            <div class="project-tech">
+
+              <span>Backend</span>
+              <span>WebSockets</span>
+              <span>Real-time</span>
+
+            </div>
+
+          </article>
+
+
+          <article class="project-card reveal">
+
+            <div class="project-top">
+
+              <span class="project-index">02</span>
+
+              <a
+                href="https://github.com/Mohammad-Alipour/menu-api"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-type">
+                BACKEND API
+              </span>
+
+              <h3>Cafe Menu API</h3>
+
+              <p>
+                A backend API for managing digital cafe menus,
+                built with a focus on clean data management
+                and practical API design.
+              </p>
+
+            </div>
+
+            <div class="project-tech">
+
+              <span>REST API</span>
+              <span>PostgreSQL</span>
+
+            </div>
+
+          </article>
+
+
+          <article class="project-card reveal">
+
+            <div class="project-top">
+
+              <span class="project-index">03</span>
+
+              <a
+                href="https://github.com/Mohammad-Alipour"
+                target="_blank"
+                rel="noopener"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+
+            </div>
+
+            <div class="project-content">
+
+              <span class="project-type">
+                OPEN SOURCE
+              </span>
+
+              <h3>More projects</h3>
+
+              <p>
+                Explore more of my experiments, projects,
+                and work on GitHub.
+              </p>
+
+            </div>
+
+            <div class="project-tech">
+
+              <span>GitHub</span>
+              <span>Code</span>
+
+            </div>
+
+          </article>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="section stack-section" id="stack">
+
+      <div class="container">
+
+        <div class="section-heading reveal">
+
+          <span class="section-number">04</span>
+
+          <div>
+            <span class="eyebrow">TECHNICAL STACK</span>
+
+            <h2>The tools I work with.</h2>
+          </div>
+
+        </div>
+
+
+        <div class="stack-grid">
+
+
+          <div class="stack-category reveal">
+
+            <span class="stack-category-number">01</span>
+
+            <h3>Core</h3>
+
+            <div class="stack-items">
+
+              <span>
+                <i class="fa-brands fa-java"></i>
+                Java
+              </span>
+
+              <span>
+                <i class="fa-solid fa-leaf"></i>
+                Spring Boot
+              </span>
+
+              <span>
+                <i class="fa-solid fa-layer-group"></i>
+                Spring Data JPA
+              </span>
+
+              <span>
+                <i class="fa-solid fa-code"></i>
+                Hibernate
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="stack-category reveal">
+
+            <span class="stack-category-number">02</span>
+
+            <h3>Architecture</h3>
+
+            <div class="stack-items">
+
+              <span>
+                <i class="fa-solid fa-server"></i>
+                REST APIs
+              </span>
+
+              <span>
+                <i class="fa-solid fa-cubes"></i>
+                Microservices
+              </span>
+
+              <span>
+                <i class="fa-solid fa-arrows-to-circle"></i>
+                RabbitMQ
+              </span>
+
+              <span>
+                <i class="fa-solid fa-diagram-project"></i>
+                Event-Driven Systems
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="stack-category reveal">
+
+            <span class="stack-category-number">03</span>
+
+            <h3>Infrastructure</h3>
+
+            <div class="stack-items">
+
+              <span>
+                <i class="fa-solid fa-database"></i>
+                PostgreSQL
+              </span>
+
+              <span>
+                <i class="fa-brands fa-docker"></i>
+                Docker
+              </span>
+
+              <span>
+                <i class="fa-brands fa-git-alt"></i>
+                Git
+              </span>
+
+              <span>
+                <i class="fa-brands fa-linux"></i>
+                Linux
+              </span>
+
+            </div>
+
+          </div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="contact-section" id="contact">
+
+      <div class="container">
+
+        <div class="contact-card reveal">
+
+          <div>
+
+            <span class="eyebrow">
+              HAVE A PROJECT IN MIND?
+            </span>
+
+            <h2>
+              Let's build something
+              <span>meaningful.</span>
+            </h2>
+
+            <p>
+              I'm always open to interesting conversations,
+              technical challenges, and opportunities to build
+              great software.
+            </p>
+
+          </div>
+
+
+          <a
+            href="mailto:imoalipour@gmail.com"
+            class="button button-primary"
+          >
+            Get in touch
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+
+    <div class="container footer-inner">
+
+      <span>
+        © 2026 Mohammad Alipour
+      </span>
+
+      <div class="footer-links">
+
+        <a
+          href="https://github.com/mohammad-alipour"
+          target="_blank"
+          rel="noopener"
+        >
+          GitHub
+        </a>
+
+        <a
+          href="https://www.linkedin.com/in/mohammdalipour/"
+          target="_blank"
+          rel="noopener"
+        >
+          LinkedIn
+        </a>
+
+        <a href="mailto:imoalipour@gmail.com">
+          Email
+        </a>
+
+      </div>
+
     </div>
-  </div>
-<br>
-  <div class="item">
-    <div class="meta">2022 — 2025</div>
-    <h3>Web Developer — Personal Projects / Freelance</h3>
-    <p class="small muted">Contributed to backend integrations, API consumption, and performance optimization using Go and PostgreSQL.</p>
-  </div>
-</div>
 
-      </section>
+  </footer>
 
-      <!-- SIDEBAR -->
-      <aside>
-        <div class="card" style="margin-bottom:14px">
-          <h2>Skills</h2>
-          <div class="skills">
-            <span class="chip">Golang</span>
-            <span class="chip">PostgreSQL</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Git</span>
-            <span class="chip">RESTful APIs</span>
-            <span class="chip">SQL</span>
-            <span class="chip">OOP & Concurrency</span>
-          </div>
-        </div>
-
-        <div class="card" style="margin-bottom:14px">
-          <h2>Education</h2>
-          <div class="small muted">Associate Degree in Computer Engineering</div>
-          <div class="meta small muted">University — Tehran</div>
-        </div>
-
-        <div class="card" id="contact">
-          <h2>Contact</h2>
-          <div class="contact-list">
-            <a href="mailto:imoalipour@gmail.com" class="contact-btn email">
-              <i class="fa-solid fa-envelope"></i> imoalipour@gmail.com
-            </a>
-            <a href="https://github.com/mohammad-alipour" target="_blank" rel="noopener" class="contact-btn github">
-              <i class="fa-brands fa-github"></i> mohammad-alipour
-            </a>
-            <a href="https://www.linkedin.com/in/mohammdalipour/" target="_blank" rel="noopener" class="contact-btn linkedin">
-              <i class="fa-brands fa-linkedin"></i> Mohmmadalipour
-            </a>
-          </div>
-        </div>
-      </aside>
-    </main>
-
-    <footer>
-      Mohammad Alipour - ©2025
-    </footer>
-  </div>
 
   <script src="script.js"></script>
+
 </body>
 </html>
