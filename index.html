@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#080a0d" />
+  <meta name="color-scheme" content="dark" />
 
   <title>Mohammad Alipour — Backend Developer</title>
 
@@ -13,12 +15,8 @@
 
   <meta name="author" content="Mohammad Alipour" />
 
-  <meta
-    name="keywords"
-    content="Mohammad Alipour, Backend Developer, Java Developer, Spring Boot Developer, Java Backend Engineer"
-  />
-
-  <link rel="icon" href="assets/profile.jpg" type="image/jpeg" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -31,11 +29,15 @@
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
     crossorigin="anonymous"
     referrerpolicy="no-referrer"
   />
 
   <link rel="stylesheet" href="style.css" />
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Mohammad Alipour — Backend Developer" />
@@ -44,9 +46,16 @@
     content="Backend Developer specializing in Java, Spring Boot, microservices, and event-driven systems."
   />
   <meta property="og:url" content="https://mohammadalipour.ir" />
+  <meta property="og:locale" content="en_US" />
   <meta
     property="og:image"
     content="https://mohammadalipour.ir/assets/profile.jpg"
+  />
+  <meta property="og:image:width" content="640" />
+  <meta property="og:image:height" content="640" />
+  <meta
+    property="og:image:alt"
+    content="Portrait of Mohammad Alipour"
   />
   <meta property="og:site_name" content="Mohammad Alipour" />
 
@@ -84,10 +93,11 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header">
 
-    <nav class="navbar container">
+    <nav class="navbar container" aria-label="Primary navigation">
 
       <a href="#home" class="brand">
         <span class="brand-mark">MA</span>
@@ -103,16 +113,27 @@
 
       <a href="#contact" class="nav-contact">
         Let's talk
-        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
       </a>
 
-      <button class="mobile-menu-button" id="mobileMenuButton">
-        <i class="fa-solid fa-bars"></i>
+      <button
+        class="mobile-menu-button"
+        id="mobileMenuButton"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-controls="mobileMenu"
+        aria-expanded="false"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
       </button>
 
     </nav>
 
-    <div class="mobile-menu" id="mobileMenu">
+    <nav
+      class="mobile-menu"
+      id="mobileMenu"
+      aria-label="Mobile navigation"
+    >
 
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
@@ -120,12 +141,12 @@
       <a href="#stack">Stack</a>
       <a href="#contact">Contact</a>
 
-    </div>
+    </nav>
 
   </header>
 
 
-  <main>
+  <main id="main-content">
 
     <section class="hero-section" id="home">
 
@@ -154,7 +175,7 @@
 
             <a href="#projects" class="button button-primary">
               View my work
-              <i class="fa-solid fa-arrow-down"></i>
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
             </a>
 
             <a
@@ -162,7 +183,7 @@
               class="button button-secondary"
             >
               Get in touch
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
             </a>
 
           </div>
@@ -174,7 +195,7 @@
               target="_blank"
               rel="noopener"
             >
-              <i class="fa-brands fa-github"></i>
+              <i class="fa-brands fa-github" aria-hidden="true"></i>
               GitHub
             </a>
 
@@ -183,12 +204,12 @@
               target="_blank"
               rel="noopener"
             >
-              <i class="fa-brands fa-linkedin"></i>
+              <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
               LinkedIn
             </a>
 
             <a href="mailto:imoalipour@gmail.com">
-              <i class="fa-solid fa-envelope"></i>
+              <i class="fa-solid fa-envelope" aria-hidden="true"></i>
               Email
             </a>
 
@@ -228,11 +249,14 @@
 
             <button
               class="architecture-node node-api"
+              type="button"
+              aria-controls="architectureTooltip"
+              aria-expanded="false"
               data-title="REST APIs"
               data-description="Designing clear and maintainable interfaces for communication between clients and services."
             >
               <span class="node-icon">
-                <i class="fa-solid fa-code"></i>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
               </span>
 
               <span>
@@ -244,11 +268,14 @@
 
             <button
               class="architecture-node node-rabbit"
+              type="button"
+              aria-controls="architectureTooltip"
+              aria-expanded="false"
               data-title="Event-Driven Systems"
               data-description="Using asynchronous communication and messaging to build loosely coupled services."
             >
               <span class="node-icon">
-                <i class="fa-solid fa-arrows-to-circle"></i>
+                <i class="fa-solid fa-arrows-to-circle" aria-hidden="true"></i>
               </span>
 
               <span>
@@ -264,7 +291,7 @@
 
               <div class="core-content">
 
-                <i class="fa-solid fa-leaf"></i>
+                <i class="fa-solid fa-leaf" aria-hidden="true"></i>
 
                 <strong>Spring Boot</strong>
 
@@ -276,11 +303,14 @@
 
             <button
               class="architecture-node node-db"
+              type="button"
+              aria-controls="architectureTooltip"
+              aria-expanded="false"
               data-title="Data Persistence"
               data-description="Working with relational databases and designing reliable data models."
             >
               <span class="node-icon">
-                <i class="fa-solid fa-database"></i>
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
               </span>
 
               <span>
@@ -292,11 +322,14 @@
 
             <button
               class="architecture-node node-services"
+              type="button"
+              aria-controls="architectureTooltip"
+              aria-expanded="false"
               data-title="Microservices"
               data-description="Building independent services with clear responsibilities and communication boundaries."
             >
               <span class="node-icon">
-                <i class="fa-solid fa-cubes"></i>
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i>
               </span>
 
               <span>
@@ -306,7 +339,13 @@
             </button>
 
 
-            <div class="architecture-tooltip" id="architectureTooltip">
+            <div
+              class="architecture-tooltip"
+              id="architectureTooltip"
+              role="status"
+              aria-live="polite"
+              aria-hidden="true"
+            >
 
               <strong id="tooltipTitle"></strong>
 
@@ -432,6 +471,10 @@
               <img
                 src="assets/azkiservice.png"
                 alt="Azkiservice"
+                width="512"
+                height="512"
+                loading="lazy"
+                decoding="async"
               />
 
             </div>
@@ -559,8 +602,9 @@
                 href="https://github.com/Mohammad-Alipour/bondflix"
                 target="_blank"
                 rel="noopener"
+                aria-label="View BondFlix on GitHub"
               >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
 
             </div>
@@ -602,8 +646,9 @@
                 href="https://github.com/Mohammad-Alipour/menu-api"
                 target="_blank"
                 rel="noopener"
+                aria-label="View Cafe Menu API on GitHub"
               >
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
               </a>
 
             </div>
@@ -644,8 +689,9 @@
                 href="https://github.com/Mohammad-Alipour"
                 target="_blank"
                 rel="noopener"
+                aria-label="View more projects on GitHub"
               >
-                <i class="fa-brands fa-github"></i>
+                <i class="fa-brands fa-github" aria-hidden="true"></i>
               </a>
 
             </div>
@@ -711,22 +757,22 @@
             <div class="stack-items">
 
               <span>
-                <i class="fa-brands fa-java"></i>
+                <i class="fa-brands fa-java" aria-hidden="true"></i>
                 Java
               </span>
 
               <span>
-                <i class="fa-solid fa-leaf"></i>
+                <i class="fa-solid fa-leaf" aria-hidden="true"></i>
                 Spring Boot
               </span>
 
               <span>
-                <i class="fa-solid fa-layer-group"></i>
+                <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
                 Spring Data JPA
               </span>
 
               <span>
-                <i class="fa-solid fa-code"></i>
+                <i class="fa-solid fa-code" aria-hidden="true"></i>
                 Hibernate
               </span>
 
@@ -744,22 +790,22 @@
             <div class="stack-items">
 
               <span>
-                <i class="fa-solid fa-server"></i>
+                <i class="fa-solid fa-server" aria-hidden="true"></i>
                 REST APIs
               </span>
 
               <span>
-                <i class="fa-solid fa-cubes"></i>
+                <i class="fa-solid fa-cubes" aria-hidden="true"></i>
                 Microservices
               </span>
 
               <span>
-                <i class="fa-solid fa-arrows-to-circle"></i>
+                <i class="fa-solid fa-arrows-to-circle" aria-hidden="true"></i>
                 RabbitMQ
               </span>
 
               <span>
-                <i class="fa-solid fa-diagram-project"></i>
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
                 Event-Driven Systems
               </span>
 
@@ -777,22 +823,22 @@
             <div class="stack-items">
 
               <span>
-                <i class="fa-solid fa-database"></i>
+                <i class="fa-solid fa-database" aria-hidden="true"></i>
                 PostgreSQL
               </span>
 
               <span>
-                <i class="fa-brands fa-docker"></i>
+                <i class="fa-brands fa-docker" aria-hidden="true"></i>
                 Docker
               </span>
 
               <span>
-                <i class="fa-brands fa-git-alt"></i>
+                <i class="fa-brands fa-git-alt" aria-hidden="true"></i>
                 Git
               </span>
 
               <span>
-                <i class="fa-brands fa-linux"></i>
+                <i class="fa-brands fa-linux" aria-hidden="true"></i>
                 Linux
               </span>
 
@@ -838,7 +884,7 @@
             class="button button-primary"
           >
             Get in touch
-            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
           </a>
 
         </div>
@@ -886,7 +932,7 @@
   </footer>
 
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 
 </body>
 </html>
